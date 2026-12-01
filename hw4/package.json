@@ -1,0 +1,20 @@
+{
+  "name": "pizza-delivery-api-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Проверки HTTP API учебного приложения Pizza Delivery",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "report": "allure generate test-results/allure --single-file --clean -o allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "22.15.30",
+    "allure-commandline": "2.33.0",
+    "allure-playwright": "3.4.3",
+    "typescript": "5.9.3",
+    "zod": "4.1.12"
+  }
+}
