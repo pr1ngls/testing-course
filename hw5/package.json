@@ -1,0 +1,18 @@
+{
+  "name": "hw5-web-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "report": "allure generate test-results/allure --clean -o allure-report",
+    "report:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "22.18.6",
+    "typescript": "5.9.3",
+    "allure-playwright": "3.4.1",
+    "allure-commandline": "2.34.1"
+  }
+}

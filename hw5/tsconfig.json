@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "useDefineForClassFields": false,
+    "noEmit": true,
+    "skipLibCheck": true
+  },
+  "include": ["src", "tests", "playwright.config.ts"]
+}
